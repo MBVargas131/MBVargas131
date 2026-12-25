@@ -1,16 +1,13 @@
-## Hi there 👋
+# Morning, I'm MBVargas131
 
-<!--
-**MBVargas131/MBVargas131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just building things. Freelance developer.
 
-Here are some ideas to get you started:
+> Hi everyone, I'm a game developer. Getting better at Rust. Writes Python & PyTorch. Into tea. 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Big on climbing
+- Usually outside when the weather cooperates
+- Scala, Kotlin & Android, Rust, Haskell, C++ & Python
+- developer tooling
+- distributed systems
+- CLI design
+- Native Dutch, learning Malay
